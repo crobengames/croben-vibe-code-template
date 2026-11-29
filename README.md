@@ -16,7 +16,7 @@ A reusable GitHub template providing a universal `.gitignore` and safety-first A
 ## Repository Status & Roadmap
 
 - [x] **Base repository foundation:** `LICENSE`, `README.md`, and universal `.gitignore`
-- [ ] **Universal AI agent rules & starter templates:** `AGENTS.md`, `.github/copilot-instructions.md`, `CLAUDE.md`, `PROJECT_CONTEXT.md`, and `docs/` state/changelog starters
+- [x] **Universal AI agent rules & starter templates:** `AGENTS.md`, `.github/copilot-instructions.md`, `CLAUDE.md`, `PROJECT_CONTEXT.md`, and `docs/` state/changelog starters
 - [ ] **Stack presets & quick-start guide:** Drop-in add-ons under `presets/web/` and `presets/godot/`, plus full setup instructions
 
 ---

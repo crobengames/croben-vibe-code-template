@@ -18,6 +18,7 @@ desktop.ini
 
 # Logs, caches & temporary files
 logs/
+!docs/logs/
 *.log
 tmp/
 .tmp/
