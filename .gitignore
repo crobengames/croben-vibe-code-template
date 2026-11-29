@@ -1,0 +1,61 @@
+# Environment, secrets & local overrides (never commit real API keys or tokens)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.local
+
+# OS artifacts
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+
+# Logs, caches & temporary files
+logs/
+*.log
+tmp/
+.tmp/
+*.tmp
+*.temp
+.cache/
+
+# Editors & IDEs (allow portable shared project configs, ignore local noise)
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.vscode/*.log
+
+.zed/*
+!.zed/settings.json
+!.zed/tasks.json
+!.zed/debug.json
+
+.idea/
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?
+*~
+*.bak
+
+# Local AI / agent state, logs & worktrees
+# (Keep AGENTS.md, CLAUDE.md, .agents/, and .github/copilot-instructions.md tracked)
+.gemini/
+.antigravity/
+.worktrees/
+.agent_logs/
+*.agent.log
+.claude/
+.cursor/
+
+# Stack-specific ignores
+# Append entries from presets/<stack>/gitignore when starting a project.
