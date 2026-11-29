@@ -1,0 +1,24 @@
+# --- Preset: Godot 4 / C# ---
+
+# Godot 4+ generated caches & imports
+.godot/
+.import/
+
+# Exported builds
+build/
+exports/
+export/
+
+# Export presets (ignored by default because they can contain signing keys or passwords;
+# remove this line only if your export_presets.cfg contains no secrets)
+export_presets.cfg
+
+# Mono / C# generated files
+.mono/
+data_*/
+*.csproj
+*.sln
+*.user
+*.rsuser
+bin/
+obj/

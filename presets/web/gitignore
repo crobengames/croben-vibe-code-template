@@ -1,0 +1,38 @@
+# --- Preset: Web / Node / JS / TS ---
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Build & framework outputs
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+.astro/
+.next/
+.nuxt/
+.svelte-kit/
+.output/
+.vercel/
+.netlify/
+public/pagefind/
+
+# TypeScript & test coverage
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# Package manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
